@@ -1,26 +1,6 @@
 [
     {
         "colo": "Default",
-        "ip": "198.41.209.213",
-        "latency": 80,
-        "line": "CM",
-        "loss": 0,
-        "node": "CDCM",
-        "speed": 1292,
-        "time": "2026-12-31 13:09:47"
-    },
-    {
-        "colo": "Default",
-        "ip": "198.41.208.195",
-        "latency": 56,
-        "line": "CM",
-        "loss": 0,
-        "node": "CDCM",
-        "speed": 1292,
-        "time": "2026-12-31 12:59:31"
-    },
-    {
-        "colo": "Default",
         "ip": "198.41.209.161",
         "latency": 61,
         "line": "CM",
@@ -51,73 +31,73 @@
     },
     {
         "colo": "Default",
-        "ip": "104.19.216.110",
+        "ip": "198.41.209.213",
+        "latency": 80,
+        "line": "CM",
+        "loss": 0,
+        "node": "CDCM",
+        "speed": 1292,
+        "time": "2026-12-31 13:09:47"
+    },
+    {
+        "colo": "Default",
+        "ip": "198.41.208.195",
+        "latency": 56,
+        "line": "CM",
+        "loss": 0,
+        "node": "CDCM",
+        "speed": 1292,
+        "time": "2026-12-31 12:59:31"
+    },
+    {
+        "colo": "Default",
+        "ip": "104.18.213.169",
+        "latency": 142,
+        "line": "CT",
+        "loss": 0,
+        "node": "QYZJBGP",
+        "speed": 1292,
+        "time": "2027-01-01 20:56:45"
+    },
+    {
+        "colo": "Default",
+        "ip": "104.17.4.211",
+        "latency": 137,
+        "line": "CT",
+        "loss": 0,
+        "node": "QYZJBGP",
+        "speed": 1292,
+        "time": "2027-01-01 20:56:30"
+    },
+    {
+        "colo": "Default",
+        "ip": "104.18.184.83",
+        "latency": 142,
+        "line": "CT",
+        "loss": 0,
+        "node": "QYZJBGP",
+        "speed": 1292,
+        "time": "2027-01-01 20:36:35"
+    },
+    {
+        "colo": "Default",
+        "ip": "104.24.232.240",
         "latency": 149,
         "line": "CT",
         "loss": 0,
         "node": "QYZJBGP",
         "speed": 1292,
-        "time": "2026-12-31 22:16:58"
+        "time": "2027-01-01 20:17:10"
     },
     {
         "colo": "Default",
-        "ip": "104.19.246.210",
+        "ip": "104.18.157.159",
         "latency": 142,
         "line": "CT",
         "loss": 0,
         "node": "QYZJBGP",
         "speed": 1292,
-        "time": "2026-12-31 21:56:42"
-    },
-    {
-        "colo": "Default",
-        "ip": "104.19.116.111",
-        "latency": 141,
-        "line": "CT",
-        "loss": 0,
-        "node": "QYZJBGP",
-        "speed": 1292,
-        "time": "2026-12-31 21:56:27"
-    },
-    {
-        "colo": "Default",
-        "ip": "162.159.36.60",
-        "latency": 68,
-        "line": "CT",
-        "loss": 0,
-        "node": "QYZJBGP",
-        "speed": 1292,
-        "time": "2026-12-31 21:36:26"
-    },
-    {
-        "colo": "Default",
-        "ip": "104.18.132.212",
-        "latency": 142,
-        "line": "CT",
-        "loss": 0,
-        "node": "QYZJBGP",
-        "speed": 1292,
-        "time": "2026-12-31 21:16:33"
-    },
-    {
-        "colo": "Default",
-        "ip": "198.41.209.213",
-        "latency": 80,
-        "line": "CU",
-        "loss": 0,
-        "node": "CDCM",
-        "speed": 1292,
-        "time": "2026-12-31 13:09:47"
-    },
-    {
-        "colo": "Default",
-        "ip": "198.41.208.195",
-        "latency": 56,
-        "line": "CU",
-        "loss": 0,
-        "node": "CDCM",
-        "speed": 1292,
-        "time": "2026-12-31 12:59:31"
+        "time": "2027-01-01 20:16:39"
     },
     {
         "colo": "Default",
@@ -148,5 +128,25 @@
         "node": "CDCM",
         "speed": 1292,
         "time": "2026-12-31 13:09:53"
+    },
+    {
+        "colo": "Default",
+        "ip": "198.41.209.213",
+        "latency": 80,
+        "line": "CU",
+        "loss": 0,
+        "node": "CDCM",
+        "speed": 1292,
+        "time": "2026-12-31 13:09:47"
+    },
+    {
+        "colo": "Default",
+        "ip": "198.41.208.195",
+        "latency": 56,
+        "line": "CU",
+        "loss": 0,
+        "node": "CDCM",
+        "speed": 1292,
+        "time": "2026-12-31 12:59:31"
     }
 ]
